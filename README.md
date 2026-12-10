@@ -34,10 +34,6 @@ Use the included `mcp-config.json` to give your AI assistant direct access:
 }
 ```
 
-## Want the full archive?
-
-Get all 72 posts + automatic updates at **[data.howtoai.com](https://howtoai-data.vercel.app)** (free for subscribers).
-
 ## About
 
 [How to AI](https://ruben.substack.com) teaches practical AI workflows — no jargon, just step-by-step guides with screenshots. 2 emails a week.
